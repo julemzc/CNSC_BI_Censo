@@ -1,0 +1,9 @@
+.ipynb_checkpoints/ 
+.venv/ 
+__pycache__/
+logs/ 
+src/.ipynb_checkpoints/
+src/__pycache__/
+*.pkl 
+Thumbs.db 
+.DS_Store

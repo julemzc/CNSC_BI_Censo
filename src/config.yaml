@@ -1,0 +1,27 @@
+# config/config.yaml
+log_dir: "./logs/"
+output_dir: "./output/"
+
+conn_simo:
+  user: "jlmartinez"
+  pass: "LaPaz2025*"
+  host: "192.168.50.37"
+  port: "5432"
+  db: "simo"
+  schema: "public"
+
+conn_wayu:
+  user: "jlmartinez"
+  pass: "LaPaz2025*"
+  host: "192.168.50.82"
+  port: "5432"
+  db: "simo40"
+  schema: ""
+
+conn_siep:
+  user: "jlmartinez"
+  pass: "LaPaz2025*"
+  host: "192.168.50.12"
+  port: "5432"
+  db: "entidades"
+  schema: "usrentidades"
